@@ -3059,6 +3059,13 @@
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-11-20/sig_e6ad25e62d8b.shadow_watcher.20261120T221503Z.f9ac298f.json"
       }
     ],
+    "sig_e7730a30adbd.shadow_addon.20261207T150746Z": [
+      {
+        "checksum": "sha256:4f404a4d0786f1295e19db82fe5fd5e805c9bccfded8484eed95ed12b4111499",
+        "path": "events/2026-12-07/sig_e7730a30adbd.shadow_addon.20261207T150746Z.4f404a4d.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-07/sig_e7730a30adbd.shadow_addon.20261207T150746Z.4f404a4d.json"
+      }
+    ],
     "sig_e90a20cbb45a.shadow_addon.20261109T083856Z": [
       {
         "checksum": "sha256:b8ce8fddfd52318aefd9a68cf8701b4f183b810496dc782bd53791313ef3847d",
