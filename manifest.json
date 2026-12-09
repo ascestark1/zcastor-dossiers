@@ -883,6 +883,11 @@
         "checksum": "sha256:c1bd9c8e733bae4871e89286047436f628f06fb8ae5dc9774acc3dc3f8f5addb",
         "path": "decisions/2026-12-08.c1bd9c8e.json",
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/decisions/2026-12-08.c1bd9c8e.json"
+      },
+      {
+        "checksum": "sha256:669e7947d54c5f938810649d29384c84f75bb70ec2b3243e025343140d1ab3dd",
+        "path": "decisions/2026-12-08.669e7947.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/decisions/2026-12-08.669e7947.json"
       }
     ]
   },
