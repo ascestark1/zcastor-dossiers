@@ -3216,6 +3216,13 @@
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-11-09/sig_be9b7b681ecd.shadow_watcher.20261109T111800Z.022bc69d.json"
       }
     ],
+    "sig_c0e7e4aba8ce.shadow_watcher.20261222T120005Z": [
+      {
+        "checksum": "sha256:9fb3457b7af7de7562a9788a6c888d03cb55bc126a1e30b333f284d27a7ff1e3",
+        "path": "events/2026-12-22/sig_c0e7e4aba8ce.shadow_watcher.20261222T120005Z.9fb3457b.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-22/sig_c0e7e4aba8ce.shadow_watcher.20261222T120005Z.9fb3457b.json"
+      }
+    ],
     "sig_c4965f6b1f3c.override.sl20261126T033936Z": [
       {
         "checksum": "sha256:886168d76ee2cca184f6afeda2a6c4c8e4f6c99dc3dbb8e0e800d9d11f0a8984",
@@ -5743,6 +5750,13 @@
         "checksum": "sha256:0acd96ceaa35d2c9b9a833ae16cd3f3538269f6e23436808253d4d5f7e95f4bb",
         "path": "trades/2026-11-09/sig_be9b7b681ecd.0acd96ce.json",
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/trades/2026-11-09/sig_be9b7b681ecd.0acd96ce.json"
+      }
+    ],
+    "sig_c0e7e4aba8ce": [
+      {
+        "checksum": "sha256:b6862fd8159aded039aa52a8bc84aad9b54b2d785746e42374ed2cd23039d92f",
+        "path": "trades/2026-12-22/sig_c0e7e4aba8ce.b6862fd8.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/trades/2026-12-22/sig_c0e7e4aba8ce.b6862fd8.json"
       }
     ],
     "sig_c1246e18a646": [
