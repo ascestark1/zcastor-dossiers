@@ -1655,6 +1655,13 @@
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-10-31/sig_422da60f32ad.shadow_watcher.20261031T043801Z.9302c543.json"
       }
     ],
+    "sig_443530ceae7b.override.sl20261222T080718Z": [
+      {
+        "checksum": "sha256:5607ba30d88fb4bb25bbec2cbeddff0324f983514dda537c1153b54572c8b152",
+        "path": "events/2026-12-22/sig_443530ceae7b.override.sl20261222T080718Z.5607ba30.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-22/sig_443530ceae7b.override.sl20261222T080718Z.5607ba30.json"
+      }
+    ],
     "sig_4798eca4c858.override.sl20261209T024414Z": [
       {
         "checksum": "sha256:5a02b8f859c4307c3e92eb015df98ad89b0554df59fce06fff2670577607a792",
@@ -1905,6 +1912,13 @@
         "checksum": "sha256:52046383c33db422e002f896ecbde560bb8190c0b0ec2eb9ac6bb2e8109ddd3a",
         "path": "events/2026-12-09/sig_5c5058e812b0.shadow_addon_result.20261209T070807Z.52046383.json",
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-09/sig_5c5058e812b0.shadow_addon_result.20261209T070807Z.52046383.json"
+      }
+    ],
+    "sig_5c9b2b8c308b.override.sl20261222T080718Z": [
+      {
+        "checksum": "sha256:64da383060591324bd5606568ce818434d50393442cf00aae57e7d1a731191e7",
+        "path": "events/2026-12-22/sig_5c9b2b8c308b.override.sl20261222T080718Z.64da3830.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-22/sig_5c9b2b8c308b.override.sl20261222T080718Z.64da3830.json"
       }
     ],
     "sig_5d174e836205.override.sl20261121T074946Z": [
@@ -3242,6 +3256,13 @@
         "checksum": "sha256:2f423122480d644beb7497150389bc9f16ae3998151a53ad2a1bab361dad04ac",
         "path": "events/2026-12-04/sig_c53361c8bca5.shadow_watcher.20261204T155156Z.2f423122.json",
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-04/sig_c53361c8bca5.shadow_watcher.20261204T155156Z.2f423122.json"
+      }
+    ],
+    "sig_c555bee3182a.override.sl20261222T080718Z": [
+      {
+        "checksum": "sha256:062fd0c62aa8cc27f90b739011add3b5e3ecfa5da08a600a7a9391c69b90f142",
+        "path": "events/2026-12-22/sig_c555bee3182a.override.sl20261222T080718Z.062fd0c6.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/events/2026-12-22/sig_c555bee3182a.override.sl20261222T080718Z.062fd0c6.json"
       }
     ],
     "sig_c7e157fcd983.override.sl20261215T170827Z": [
