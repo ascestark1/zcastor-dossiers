@@ -1027,6 +1027,13 @@
         "path": "decisions/2026-12-24.bd7eac68.json",
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/decisions/2026-12-24.bd7eac68.json"
       }
+    ],
+    "2026-12-25": [
+      {
+        "checksum": "sha256:6cb0a8382fd16c6e303a64fe681771c69cb2e7d2573b3b6ae667e815f9d143f5",
+        "path": "decisions/2026-12-25.6cb0a838.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/decisions/2026-12-25.6cb0a838.json"
+      }
     ]
   },
   "events": {
