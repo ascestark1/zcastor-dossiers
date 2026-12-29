@@ -6121,6 +6121,13 @@
         "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/trades/2026-11-21/sig_d32c169819f2.87d07047.json"
       }
     ],
+    "sig_d45a7eb40e24": [
+      {
+        "checksum": "sha256:0efd9d5b10ec8a0e75dba661872ef9286c7fa126c044ee0fab3397151d24cc13",
+        "path": "trades/2026-12-29/sig_d45a7eb40e24.0efd9d5b.json",
+        "uri": "https://raw.githubusercontent.com/ascestark1/zcastor-dossiers/main/trades/2026-12-29/sig_d45a7eb40e24.0efd9d5b.json"
+      }
+    ],
     "sig_d49dcff86bd3": [
       {
         "checksum": "sha256:43ec0fd47874cf4e70cdd9260b998020b6ada4eb33343a3d4b217b53dbc7604e",
